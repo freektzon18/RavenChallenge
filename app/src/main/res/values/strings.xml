@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RavenChallenge</string>
+    <string name="hacker_new_title_list_news">Hacker News</string>
+    <string name="hacker_new_title_detail_news">Detail News</string>
+    <string name="hacker_new_message_loading_history">Loading history...</string>
+    <string name="hacker_new_message_anonymous">Anonymous</string>
+    <string name="hacker_new_tittle_error_no_inf">EMPTY NEST</string>
+    <string name="hacker_new_txt_button_retry">RETRY</string>
+    <string name="hacker_new_message_no_information">We couldn\'t find any saved news and the server is unreachable. Check your connection!</string>
+    <string name="hacker_new_tittle_delete_news">DELETE NEWS</string>
+    <string name="hacker_new_message_delete_news">Are you sure you want to remove this story from your list? It won\'t appear again.</string>
+    <string name="hacker_new_txt_button_delete">DELETE</string>
+    <string name="hacker_new_txt_button_cancel">CANCEL</string>
+
+</resources>
