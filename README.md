@@ -76,7 +76,7 @@ bash ./gradlew test
 
 ## ⚙️ Getting Started
 
-bash git clone https://github.com/tu-usuario/RavenChallenge.git cd RavenChallenge ./gradlew assembleDebug
+bash git clone https://github.com/freektzon18/RavenChallenge.git cd RavenChallenge ./gradlew assembleDebug
 
 Requisitos:
 - Android Studio Ladybug o superior
